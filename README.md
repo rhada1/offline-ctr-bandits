@@ -202,12 +202,13 @@ meilleur contrôle de la mise à jour des distributions d’action
 L’objectif est d’évaluer si PPO offre de meilleures estimations offline (IPS/WIS) que REINFORCE.
 
 # Résultats comparatifs (IPS & WIS)
-1) REINFORCE
+# 1) REINFORCE
+
 |   Epoch |               IPS |               WIS |
 | ------: | ----------------: | ----------------: |
 |       1 |            0.0998 |            0.1691 |
 |       2 |            0.1513 |            0.1743 |
-| **3** | **0.1818 (peak)** |            0.1737 |
+| **3**   | **0.1818 (peak)** |            0.1737 |
 |       5 |            0.0504 | **0.1820 (peak)** |
 
 
@@ -221,7 +222,8 @@ La variance IPS devient instable après epoch 4 (importance weighting faible)
 
 WIS reste stable et fiable jusqu’à la fin
 
-2) PPO (10 epochs)
+# 2) PPO (10 epochs)
+
 | Epoch |    IPS |           WIS |
 | ----: | -----: | ------------: |
 |     1 | 0.0907 |        0.1798 |
@@ -247,7 +249,8 @@ PPO montre :
 
 - aucun effondrement après les premiers epochs
 
- Résumé Comparatif
+ # Résumé Comparatif
+
 | Méthode       | Peak IPS   | Peak WIS   | Stabilité                                     |
 | ------------- | ---------- | ---------- | --------------------------------------------- |
 | **REINFORCE** | **0.1818** | **0.1820** |  IPS instable après epoch 4, variance élevée |
